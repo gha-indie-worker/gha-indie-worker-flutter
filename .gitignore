@@ -1,12 +1,26 @@
 /target
+/tool/android-release-contract/target/
 /node_modules
 /build
 /.dart_tool
 /coverage
+/_apalache-out
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
 .DS_Store
 .env
 .env.*
 !.env.example
 *.sqlite
 Cargo.lock
+!tool/android-release-contract/Cargo.lock
 
+# Repository-local temporary data and authorized Git worktrees
+tmp
+temp
+tmp/worktrees
+temp/worktrees
+# Local temporary directories and repository-owned worktrees
+tmp/
+temp/

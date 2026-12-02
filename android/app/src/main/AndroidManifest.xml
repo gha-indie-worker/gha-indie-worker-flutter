@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="gha_indie_worker_gha_indie_worker_flutter"
+        android:label="opto_sync_opto_sync_flutter"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

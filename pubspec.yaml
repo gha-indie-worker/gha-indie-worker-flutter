@@ -1,5 +1,5 @@
-name: gha_indie_worker_flutter
-description: Flutter client for GHA Indie Worker
+name: opto_sync_flutter
+description: Flutter client for Opto Sync
 publish_to: "none"
 version: 0.1.0
 environment:
@@ -7,4 +7,6 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

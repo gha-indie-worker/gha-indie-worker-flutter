@@ -1,4 +1,4 @@
-package dev.codexsweep.gha_indie_worker_gha_indie_worker_flutter
+package dev.codexsweep.opto_sync_opto_sync_flutter
 
 import io.flutter.embedding.android.FlutterActivity
 

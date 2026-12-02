@@ -1,8 +1,8 @@
-# Canonical flags-2-env contract for gha-indie-worker-flutter.
+# Canonical flags-2-env contract for opto-sync-flutter.
 # Client credentials remain outside argv; this file is the typed public configuration boundary.
 
 [identity]
-service = "gha-indie-worker-flutter"
+service = "opto-sync-flutter"
 type_name = "RuntimeEnv"
 
 [help]
