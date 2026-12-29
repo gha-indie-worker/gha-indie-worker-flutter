@@ -7,6 +7,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+
   gha_indie_worker_client:
     git:
       url: https://github.com/gha-indie-worker/gha-indie-worker-clients.git
